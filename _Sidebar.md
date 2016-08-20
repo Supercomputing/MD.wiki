@@ -1,1 +1,1 @@
-NAMD [https://github.com/ET-Research/MD/wiki/NAMD]
+[**NAMD**](https://github.com/ET-Research/MD/wiki/NAMD)
