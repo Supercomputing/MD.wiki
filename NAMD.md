@@ -1,1 +1,1 @@
-* [Errors](https://github.com/ET-Research/MD/wiki/NAMD-Errors)
+* [**Errors**](https://github.com/ET-Research/MD/wiki/NAMD-Errors)
