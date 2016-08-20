@@ -7,7 +7,7 @@ This has nothing to do with the force field parameter file. Most likely this is 
 ## Solution
 Modify the input **psf** file so that only one copy of the improper bond atom indices is kept.
 
-## Specific Incidences
+## Specific Incidence
 (author: Steven(Yuhang) Wang)
 
 I tried to patch the arginine with **RN3** patch using the CHARMM36 topology *toppar_all36_prot_arg0.str* 
