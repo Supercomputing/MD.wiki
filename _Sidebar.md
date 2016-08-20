@@ -1,1 +1,1 @@
-NAMD
+NAMD [https://github.com/ET-Research/MD/wiki/NAMD]
