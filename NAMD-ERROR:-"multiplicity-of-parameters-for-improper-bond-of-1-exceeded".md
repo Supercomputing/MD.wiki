@@ -59,6 +59,7 @@ I tried to patch the arginine with **RN3** patch using the CHARMM36 topology *to
 
 In order to only leave one copy of the improper bond, comment out this line in the **RN3** section 
 of the toppar file:
+
     !IMPH NH2 HH21 HH22 CZ
 
 After doing this, the new **psf** file only has one copy of the arginine improper bond left and the problem
